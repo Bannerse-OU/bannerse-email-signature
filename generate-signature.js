@@ -14,6 +14,13 @@ function slugify(value) {
     .replace(/^-+|-+$/g, "") || "signature";
 }
 
+function toPhoneRaw(phone) {
+  const trimmed = String(phone || "").trim();
+  const digits = trimmed.replace(/[^\d]/g, "");
+  if (!digits) return "";
+  return trimmed.startsWith("+") ? `+${digits}` : digits;
+}
+
 async function ask(rl, question) {
   return new Promise((resolve) => rl.question(question, resolve));
 }
@@ -25,8 +32,8 @@ async function main() {
     const name = await ask(rl, "Full name: ");
     const title = await ask(rl, "Title: ");
     const phone = await ask(rl, "Phone (display, e.g. +36 20 499 9815): ");
-    const phoneRaw = await ask(rl, "Phone (raw for tel:, e.g. +36204999815): ");
     const email = await ask(rl, "Email: ");
+    const phoneRaw = toPhoneRaw(phone);
 
     const template = fs.readFileSync(templatePath, "utf8");
     const html = template
