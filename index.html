@@ -4,20 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bannerse E-mail Signature</title>
-    <style>
-      .logo-cell {
-        position: relative;
-      }
-      .logo-cell::after {
-        content: '';
-        position: absolute;
-        right: 0;
-        top: 4px;
-        width: 2px;
-        height: 82px;
-        background-color: #38138E4D;
-      }
-    </style>
   </head>
   <body style="background: #ffffff; margin: 0; font-family: 'Inter', Arial, Helvetica, sans-serif;">
     <table
@@ -26,7 +12,7 @@
       cellpadding="0"
       cellspacing="0"
       border="0"
-      style="width: 100%; max-width: 300px; max-height: 164px; overflow: hidden; border: 0; border-collapse: separate; border-spacing: 0; color: #333333;"
+      style="width: 100%; max-width: 300px; overflow: hidden; border: 0; border-collapse: separate; border-spacing: 0; color: #333333;"
     >
       <tr>
         <td class="block top" style="padding: 0 0 8px 0;">
@@ -38,7 +24,7 @@
             width="100%"
           >
             <tr>
-              <td class="logo-cell" style="width: 1%; vertical-align: top; padding-right: 24px; padding-top: 4px;">
+              <td class="logo-cell" style="width: 1%; vertical-align: top; padding-right: 12px; padding-top: 4px;">
                 <a href="https://bannerse.com" class="img-link">
                   <img
                     src="https://assets.bannerse.com/email/bannerse_emblem.png"
@@ -48,9 +34,12 @@
                   />
                 </a>
               </td>
+              <td class="separator-cell" style="width: 2px; vertical-align: top; padding-top: 4px; font-size: 0; line-height: 0;">
+                <div style="width: 2px; height: 82px; background-color: #38138E4D; font-size: 0; line-height: 0;">&nbsp;</div>
+              </td>
               <td
                 class="info-cell"
-                style="padding-left: 24px; vertical-align: top;"
+                style="padding-left: 12px; vertical-align: top;"
               >
                 <div class="name" style="font-size: 15px; font-weight: 700; color: #212121; line-height: 1.1;">
                   {{name}}
@@ -87,40 +76,48 @@
       </tr>
       <tr>
         <td class="block strip" style="padding: 8px 0 0 0;">
-          <div
+          <table
             class="banner"
-            style="display: flex; align-items: center; height: 44px; background: linear-gradient(90deg, #38138e 0%, #7e42ca 100%); color: #ffffff; border-radius: 0 16px 16px 16px;"
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            height="44"
+            style="background: linear-gradient(90deg, #38138e 0%, #7e42ca 100%); background-color: #38138e; color: #ffffff; border-radius: 0 16px 16px 16px;"
           >
-            <div class="banner-left" style="padding: 0 12px; flex-shrink: 0;">
-              <a href="https://bannerse.com" class="img-link">
-                <img
-                  src="https://assets.bannerse.com/email/bannerse_logo_white.png"
-                  alt="Bannerse"
-                  height="31"
-                  style="width: auto; height: 31px; display: block; border: 0;"
-                />
-              </a>
-            </div>
-            <div class="banner-center" style="flex: 1; text-align: center; font-size: 14px; font-weight: 700;">
-              <a
-                href="https://bannerse.com"
-                class="banner-link"
-                style="color: #ffffff; text-decoration: none;"
-                >bannerse.com</a
-              >
-            </div>
-            <div class="banner-right" style="padding: 0 12px 0 8px; flex-shrink: 0;">
-              <a href="https://www.linkedin.com/company/bannerse/" class="img-link">
-                <img
-                  src="https://assets.bannerse.com/email/linkedin_logo.png"
-                  alt="LinkedIn"
-                  width="24"
-                  height="24"
-                  style="display: block; border: 0;"
-                />
-              </a>
-            </div>
-          </div>
+            <tr>
+              <td class="banner-left" height="44" valign="middle" style="width: 1%; padding: 0 12px;">
+                <a href="https://bannerse.com" class="img-link">
+                  <img
+                    src="https://assets.bannerse.com/email/bannerse_logo_white.png"
+                    alt="Bannerse"
+                    height="31"
+                    style="width: auto; height: 31px; display: block; border: 0;"
+                  />
+                </a>
+              </td>
+              <td class="banner-center" height="44" valign="middle" style="text-align: center; font-size: 14px; font-weight: 700;">
+                <a
+                  href="https://bannerse.com"
+                  class="banner-link"
+                  style="color: #ffffff; text-decoration: none;"
+                  >bannerse.com</a
+                >
+              </td>
+              <td class="banner-right" height="44" valign="middle" style="width: 1%; padding: 0 12px 0 8px; text-align: right;">
+                <a href="https://www.linkedin.com/company/bannerse/" class="img-link">
+                  <img
+                    src="https://assets.bannerse.com/email/linkedin_logo.png"
+                    alt="LinkedIn"
+                    width="24"
+                    height="24"
+                    style="display: block; border: 0;"
+                  />
+                </a>
+              </td>
+            </tr>
+          </table>
         </td>
       </tr>
       <tr>
